@@ -132,6 +132,4 @@ npm run build
 
 MIT License
 
-## Deployment Website Link
 
-https://multi-calculator-app.vercel.app
